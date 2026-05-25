@@ -4,22 +4,22 @@
 ## 1. Présentation du projet
 ### Ce projet consiste à développer un système complet de gestion informatique des achats auprès des fournisseurs. Il s’inscrit dans le cadre du cours de développement d'applications et bases de données – Deuxième Année (L2) – **Institut Supérieur d'Informatique (ISI)**.
 
-### L’objectif principal est de concevoir une application permettant de moderniser le processus d'achat d'une entreprise sénégalaise de distribution de matériel informatique en remplaçant la gestion manuelle sur papier afin de gérer efficacement :
-### * Les fournisseurs et leurs coordonnées.
-### * Les produits et le suivi des stocks.
-### * Les commandes et le calcul automatique des montants.
+ L’objectif principal est de concevoir une application permettant de moderniser le processus d'achat d'une entreprise sénégalaise de distribution de matériel informatique en remplaçant la gestion manuelle sur papier afin de gérer efficacement :
+ * Les fournisseurs et leurs coordonnées.
+ * Les produits et le suivi des stocks.
+ * Les commandes et le calcul automatique des montants.
 
-### Le projet met un accent particulier sur l'architecture logicielle, la sécurité des données, la cohérence fonctionnelle et l’organisation professionnelle du code.
+* Le projet met un accent particulier sur l'architecture logicielle, la sécurité des données, la cohérence fonctionnelle et l’organisation professionnelle du code.
 
 ---
 
 ## 2. Fonctionnalités principales
 
-### 👥 Gestion des fournisseurs (CRUD complet)
- ### * Création d'un nouveau fournisseur avec génération de code unique (ex : F001).
-### * Affichage de la liste et détails complets d'un fournisseur (par ID ou code).
- ### * Modification et recherche multicritères (par code ou raison sociale).
-  ### * Suppression sécurisée : un fournisseur ne peut être supprimé s'il a des commandes associées.
+ ### Gestion des fournisseurs (CRUD complet)
+  * Création d'un nouveau fournisseur avec génération de code unique (ex : F001).
+ * Affichage de la liste et détails complets d'un fournisseur (par ID ou code).
+  * Modification et recherche multicritères (par code ou raison sociale).
+   * Suppression sécurisée : un fournisseur ne peut être supprimé s'il a des commandes associées.
 
 ###  Gestion des produits (CRUD complet)
  * Ajout et modification des produits (désignation, prix unitaire, stock).
@@ -37,7 +37,7 @@
 ###  Rapports et statistiques
 * Liste des commandes filtrées par fournisseur.
 * Extraction des commandes en attente de validation.
-* Calcul de la valeur totale du stock en magasin ($\sum \text{prix\_unitaire} \times \text{stock}$).
+* Calcul de la valeur totale du stock en magasin 
 * Top 5 des produits les plus commandés et calcul du Chiffre d'Affaires global.
 
 ---
@@ -76,7 +76,7 @@ gestion_commandes/
 └── README.md                # Documentation du projet
 `````
 ## 4. Base de données
-* **Système de gestion :** PostgreSQL (Hôte local : `127.0.0.1`)
+* **Système de gestion :** PostgreSQL
 * **Principe de versionnement :** La base de données n’est pas stockée directement sur GitHub. Seuls les scripts de structure et d'initialisation Python/SQL sont versionnés. Chaque membre du groupe recrée la base localement à l'aide des fichiers racine :
   * `create_tables.py` : Génération des tables avec clés primaires, uniques et étrangères.
   * `insert_test_data.py` : Remplissage des tables avec un jeu de données de test.
@@ -93,7 +93,7 @@ gestion_commandes/
 ## 6. Technologies utilisées
 Les technologies sont choisies afin d’assurer stabilité, robustesse et cohérence avec les contraintes du cours :
 * **Application :** Python 3.x (Respect strict des conventions de style **PEP 8**)
-* **Base de données :** PostgreSQL (Port par défaut : `5432`)
+* **Base de données :** PostgreSQL 
 * **Connecteur :** `psycopg2-binary` pour la communication Python-PostgreSQL
 
 ---
@@ -111,8 +111,8 @@ Chaque membre travaille sur des branches Git dédiées avant de fusionner le cod
 
 ## 8. Installation et exécution (résumé)
 1. Installez **PostgreSQL** et vérifiez son bon fonctionnement en local.
-2. Créez une base de données nommée `postgres` .
-3. Installez les dépendances du projet : `pip install -r requirements.txt`.
+2. Créez une base de données  .
+3. Installez les dépendances du projet . `pip install -r requirements.txt`.
 4. Configurez vos accès dans `database/config.py` (Hôte, Utilisateur et Mot de passe).
 5. Exécutez `python create_tables.py` puis `python insert_test_data.py`.
 6. Lancez l'application avec la commande : `python main.py`.
@@ -129,7 +129,7 @@ Ce projet constitue la note finale de l’examen pratique. L’évaluation prend
 ---
 
 ## 10. Auteurs
-Projet réalisé par les étudiants de **L2 Informatique De Gestion** :
+Projet réalisé par les étudiants de ** L2 Informatique De Gestion** :
 * **[DIALLO Adama Sadio]** - ISI Keur Massar
 
 
