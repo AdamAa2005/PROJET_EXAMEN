@@ -10,9 +10,9 @@ try:
         """)
         tables = cursor.fetchall()
 
-        print("\n--- 📋 LISTE DES TABLES TROUVÉES DANS TA BASE ---")
+        print("\n--- LISTE DES TABLES TROUVÉES DANS TA BASE ---")
         if not tables:
-            print("❌ Aucune table n'a été trouvée dans cette base de données !")
+            print("Aucune table n'a été trouvée dans cette base de données !")
         else:
             for t in tables:
                 print(f"Schéma : {t[0]}  |  Nom de la table : {t[1]}")
@@ -20,3 +20,4 @@ try:
 
 except Exception as e:
     print(f"Erreur lors de l'analyse : {e}")
+    

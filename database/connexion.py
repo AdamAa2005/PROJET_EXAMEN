@@ -16,23 +16,6 @@ class DatabaseConnection:
             cls._instance._initialiser_pool()
         return cls._instance
 
-    def _initialiser_pool(self):
-        """Initialise le pool de connexions avec tes identifiants"""
-        try:
-            # On configure le pool (Minimum 1 connexion, Maximum 10 connexions)
-            self._connection_pool = psycopg2.pool.SimpleConnectionPool(
-                1, 10,
-                host=connexion_database["host"],
-                database=connexion_database["database"],
-                user=connexion_database["user"],
-                password=connexion_database["password"],
-                port=connexion_database["port"],
-                options=connexion_database["options"]
-            )
-            print("Pool de connexions initialisé avec succès.")
-        except Exception as e:
-            print(f"Erreur d'initialisation du pool: {e}")
-            self._connection_pool = None
 
     @contextmanager
     def get_connection(self):
