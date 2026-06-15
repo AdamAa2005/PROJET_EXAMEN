@@ -1,3 +1,4 @@
+TYBE_BD ="mysql"
 connexion_database= {
     "host": "localhost",
     "database": "GESTION_COMMANDES",
